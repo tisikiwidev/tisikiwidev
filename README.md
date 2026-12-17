@@ -2,9 +2,7 @@
 
 **Cloud Engineer** · AWS · Terraform · Kubernetes · CI/CD
 
-I build cloud systems that stay up, ship without downtime, and come with proof.
-Infrastructure as code, security checks in every pipeline, and failure experiments
-that test the design, not just the happy path.
+Aspiring Cloud/DevOps Engineer, moving from design and web work into infrastructure. I'm building and testing cloud projects in public. My Kubernetes work runs locally and in CI, and my AWS infrastructure is validated but not yet deployed.
 
 ### What I Bring
 
