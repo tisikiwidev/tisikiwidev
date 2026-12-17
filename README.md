@@ -1,6 +1,6 @@
 ## Hello, I'm Prudence Alex 👋
 
-**Cloud Engineer** · AWS · Terraform · Kubernetes · CI/CD
+**Aspiring Cloud/DevOps Engineer** · AWS · Terraform · Kubernetes · CI/CD
 
 Aspiring Cloud/DevOps Engineer, moving from design and web work into infrastructure. I'm building and testing cloud projects in public. My Kubernetes work runs locally and in CI, and my AWS infrastructure is validated but not yet deployed.
 
